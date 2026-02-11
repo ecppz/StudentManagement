@@ -1,4 +1,5 @@
 ﻿using StudentManagement.Classes;
+using StudentManagement.Responses;
 
 namespace StudentManagement.Interfaces
 {

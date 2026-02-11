@@ -1,4 +1,4 @@
-﻿namespace StudentManagement.Classes
+﻿namespace StudentManagement.Responses
 {
     public class OperationResult
     {

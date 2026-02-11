@@ -1,8 +1,10 @@
 ﻿using StudentManagement.Classes;
+using StudentManagement.Interfaces;
+using StudentManagement.Responses;
 
 namespace StudentManagement.Services
 {
-    public class StudentService
+    public class StudentService : IStudentService
     {
         public OperationResult AddStudent(Group group, Student student)
         {
